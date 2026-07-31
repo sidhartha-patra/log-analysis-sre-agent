@@ -1,0 +1,3 @@
+2026-01-04T08:11:00Z auth ERROR correlation=auth-2001 message="invalid signature from upstream issuer"
+2026-01-04T08:11:05Z auth ERROR correlation=auth-2002 message="invalid signature from upstream issuer"
+2026-01-04T08:11:09Z web WARN correlation=auth-2003 message="login latency above 1500ms"

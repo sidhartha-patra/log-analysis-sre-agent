@@ -1,0 +1,8 @@
+services:
+  log-analysis-sre-agent:
+    build:
+      context: .
+    ports:
+      - "8000:8000"
+    environment:
+      LOG_ANALYSIS_SRE_AGENT_ENVIRONMENT: container

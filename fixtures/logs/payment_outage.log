@@ -1,0 +1,4 @@
+2026-01-03T10:00:00Z api ERROR correlation=pay-1001 message="database timeout after 2500ms" user=alice@example.com
+2026-01-03T10:00:01Z payments ERROR correlation=pay-1002 message="database timeout after 2600ms" token=Bearer supersecret
+2026-01-03T10:00:02Z api WARN correlation=pay-1003 message="retry exhausted after 3 attempts"
+2026-01-03T10:00:03Z edge INFO correlation=pay-1004 message="request completed with 503 upstream"
